@@ -1,0 +1,10 @@
+{
+    "name": "com.gfool6.fztools.face-fx-separator",
+    "displayName": "FZ Face FX Separator",
+    "version": "1.0.0",
+    "unity": "2022.3",
+    "description": "gfool6's avatar custom tool.",
+    "vpmDependencies": {
+        "com.gfool6.fztools.core": ">=1.0.0"
+    }
+}
